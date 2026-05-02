@@ -1,0 +1,12 @@
+# Extracted video frames — kept local only (too large for GitHub)
+# The online site uses Header.mp4 directly via the <video> fallback
+frames/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+*.swp
